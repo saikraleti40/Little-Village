@@ -24,7 +24,6 @@ Error generating stack: `+e.message+`
           border-bottom: 1px solid rgba(0,0,0,0.05);
           color: var(--text-dark);
         }
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
         .nav-content {
           display: flex;
           justify-content: space-between;
